@@ -1,0 +1,209 @@
+/* ======================
+   Global Styles
+====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1e1e1e;
+  background: linear-gradient(120deg, #f6f4f2, #eef1f5);
+  line-height: 1.6;
+}
+
+/* ======================
+   Navigation
+====================== */
+.nav {
+  position: fixed;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #1e1e1e;
+  font-size: 0.9rem;
+  position: relative;
+}
+
+.nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -4px;
+  left: 0;
+  background: #1e1e1e;
+  transition: width 0.3s ease;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* ======================
+   Hero Section
+====================== */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: url(Desain\ tanpa\ judul-24\ copy.png);
+  border-width: 70%;
+  aspect-ratio: 16:9;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-tagline {
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+/* ======================
+   Sections
+====================== */
+.section {
+  padding: 6rem 2rem;
+}
+
+.section-inner {
+  max-width: 900px;
+  margin: auto;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* ======================
+   About
+====================== */
+.about-text {
+  font-size: 1rem;
+  max-width: 700px;
+}
+
+/* ======================
+   Works
+====================== */
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.work-card {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-6px);
+}
+
+.work-image {
+  height: 180px;
+  background: linear-gradient(135deg, #cfd9df, #e2ebf0);
+  margin-bottom: 1rem;
+}
+
+/* ======================
+   Skills
+====================== */
+.skills-list {
+  list-style: none;
+}
+
+.skills-list li {
+  margin-bottom: 0.8rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.skills-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+}
+
+/* ======================
+   Contact
+====================== */
+.contact-text {
+  margin-bottom: 1.5rem;
+}
+
+.contact-email {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  color: #1e1e1e;
+  text-decoration: none;
+}
+
+.social-links a {
+  margin-right: 1.2rem;
+  text-decoration: none;
+  color: #555;
+}
+
+.social-links a:hover {
+  color: #000;
+}
+
+/* ======================
+   Footer
+====================== */
+.footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+/* ======================
+   Responsive
+====================== */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .nav nav {
+    display: none;
+  }
+}
